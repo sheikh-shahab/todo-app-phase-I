@@ -1,0 +1,23 @@
+{
+  "name": "todo-console-app-web",
+  "version": "1.0.0",
+  "description": "Web interface for the console-based Todo application",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Build script for Vercel'",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "todo",
+    "application",
+    "python",
+    "vercel"
+  ],
+  "author": "Shahmeer",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "vercel": "^32.4.1"
+  }
+}

@@ -1,0 +1,8 @@
+# Requirements for Console-based Todo Application
+# Python 3.13+
+
+# Testing framework
+pytest>=8.0.0
+
+# Optional: for future enhancements if needed
+# (keeping to built-in libraries per project constitution for now)

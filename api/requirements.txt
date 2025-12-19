@@ -1,0 +1,2 @@
+# Requirements for Vercel deployment of Todo Application
+# Using only standard library for now per project constitution

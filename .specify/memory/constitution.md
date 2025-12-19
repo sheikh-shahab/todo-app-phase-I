@@ -1,55 +1,62 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: n/a -> 1.0.0 (initial constitution establishment)
+List of modified principles: none (new constitution)
+Added sections: All core principles, technical constraints, development workflow
+Removed sections: none
+Templates requiring updates:
+   - .specify/templates/plan-template.md - ⚠ pending review
+   - .specify/templates/spec-template.md - ⚠ pending review
+   - .specify/templates/tasks-template.md - ⚠ pending review
+   - .specify/templates/commands/*.md - ⚠ pending review
+Follow-up TODOs: None
+-->
+# Console-based Todo Application Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Specification First
+Every feature must be defined in Spec-Kit Plus specifications before implementation; No code without an approved spec; All features documented with inputs, outputs, edge cases, and acceptance criteria. Rationale: Ensures clear requirements and prevents feature creep.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Correctness
+Application behavior must exactly match written specifications; No deviation from approved specs; Behavior verified through manual console testing. Rationale: Maintains trust in the system and reduces unexpected bugs.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Simplicity
+Prefer clear, readable solutions over clever or complex ones; Clean code principles applied; Functions have single responsibility; YAGNI principles followed. Rationale: Improves maintainability and reduces cognitive load for developers.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Traceability
+Every feature must map directly to a specification; All behavior traceable to specs; No undocumented features; Versioned history preserved in specs. Rationale: Enables verification of implementation against requirements and simplifies debugging.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Maintainability
+Code should be easy to extend and refactor; Meaningful variable and function names; Clear separation of concerns; Proper Python project structure maintained. Rationale: Reduces long-term maintenance costs and enables sustainable growth.
 
-### [PRINCIPLE_6_NAME]
+### VI. Quality Assurance
+All features and changes must be tested before implementation; All behavior traceable to specifications; Code follows clean code principles and quality standards. Rationale: Ensures reliable operation and prevents regressions.
 
+## Technical Constraints
 
-[PRINCIPLE__DESCRIPTION]
+Technology stack requirements:
+- Language: Python 3.13+
+- Runtime: Console application only
+- Dependency management: UV
+- No external frameworks unless explicitly specified
+- Data persistence method must be defined in spec (in-memory or file-based)
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+Project structure requirements:
+- /src directory contains all Python source code
+- /specs directory contains all spec files with versioned history preserved
+- Repository includes sp.constitution, README.md, and CLAUDE.md files
+- Setup instructions and how to run the application documented in README
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Development Workflow
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- Specification-first development approach required
+- Claude Code must strictly follow the active spec
+- No assumptions beyond what is written in the spec
+- All 5 basic features (Add, View, Update, Delete, Mark Complete/Incomplete) implemented exactly as specified
+- Output formatting must be consistent and readable
+- Manual console testing confirms all behaviors work as expected
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+Constitution supersedes all other practices; All implementations must comply with specified principles; Amendments require documentation and approval; All changes must verify compliance with project principles; Compliance reviews must occur during code reviews.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-18 | **Last Amended**: 2025-12-18
